@@ -1,0 +1,25 @@
+*{box-sizing: border-box;font-family: "Poppins", sans-serif;}
+    body,html{margin:0;padding:0;width:100%;min-height:100vh;max-height: auto;}
+        .MainContainer{padding: 0.5rem;margin-block-start: 3.5rem;}
+        .GridContainer{display: grid;grid-template-columns:1fr;
+            grid-template-areas: "Box1" "Box2" "Box3" "Box4" ;gap: 1.5rem;}
+            .GridBox1{border-top:0.3rem solid hsl(180, 62%, 55%);grid-area: Box1;}
+            .GridBox2{border-top:0.3rem solid hsl(0, 78%, 62%);grid-area: Box2;}
+            .GridBox3{border-top:0.3rem solid hsl(34, 97%, 64%);grid-area: Box3;}
+            .GridBox4{border-top:0.3rem solid hsl(212, 86%, 64%);grid-area: Box4;}
+
+            article{padding: 1rem;border-radius: 0.3rem;padding:1.3rem;box-shadow: 0px 1px 10px;}
+            header{text-align: center;}
+            .firstHeader{font-size: 1.6rem;color: hsl(234, 12%, 34%);font-weight:300 ;}
+            .secondHeader{font-size: 1.6rem;font-weight: 600;}
+             p{color: hsl(212, 6%, 44%);}
+
+            Img{width:3rem}
+            .Img_direction_style{display: flex;justify-content: end;}
+           
+    @media(width > 450px){article{max-width: 60vw;margin-inline: auto;}}
+    @media(width > 750px){.MainContainer{min-height: 100vh;position: relative;display: flex;flex-direction: column;gap:5rem;}
+         .GridContainer{margin-inline: auto;width: 100%;max-width: 1000px;display: grid;grid-template-columns: repeat(3,1fr);
+            grid-template-areas: "Box1 Box2 Box4"
+                                 "Box1 Box3 Box4";}
+         .SideColumns{height:50%;position: relative;top:25%}}
